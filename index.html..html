@@ -1,0 +1,1178 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VATIKA Restaurant | Est. 1996 • Famous Non-Veg &amp; Delivery in Kathua</title>
+  <meta name="description" content="VATIKA Restaurant, established in 1996 on Dream Park Road near Excellence Tower, Kathua. Famous for Chilly Chicken, Chicken Pakora, and authentic non-veg specialties. Delivery charges are 10% of your order. Call 7006950655." />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            maroon: {
+              DEFAULT: '#4A0E17',
+              dark: '#2D070D',
+              light: '#6B1623',
+            },
+            navy: {
+              DEFAULT: '#0F172A',
+              light: '#1E293B',
+            },
+            gold: {
+              DEFAULT: '#D4AF37',
+              bright: '#F59E0B',
+              light: '#FDE68A',
+            },
+            ivory: {
+              DEFAULT: '#FAF8F5',
+              dark: '#F1ECE4',
+            },
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #0F172A;
+      color: #FAF8F5;
+    }
+
+    h1, h2, h3, .font-heritage {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+
+    /* Subtle custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0F172A;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #4A0E17;
+      border-radius: 9999px;
+      border: 1px solid #D4AF37;
+    }
+
+    /* Card hover zoom */
+    .dish-card:hover .dish-img {
+      transform: scale(1.07);
+    }
+
+    /* Gold shimmer border */
+    .gold-glow {
+      box-shadow: 0 10px 35px -5px rgba(212, 175, 55, 0.18);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-gold selection:text-navy overflow-x-hidden">
+
+  <!-- TOP DELIVERY ANNOUNCEMENT BAR -->
+  <div class="bg-gradient-to-r from-maroon-dark via-maroon to-maroon-dark border-b border-gold/40 text-ivory sticky top-0 z-50 shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 py-2.5 flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left">
+      <div class="flex items-center justify-center sm:justify-start gap-2 text-xs sm:text-sm font-medium tracking-wide">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-gold/20 text-gold-bright shrink-0">
+          <i data-lucide="bike" class="w-3.5 h-3.5"></i>
+        </span>
+        <span>
+          <strong class="text-gold-bright uppercase tracking-wider">Home Delivery:</strong>
+          Delivery charges are <strong class="text-white underline decoration-gold decoration-2">10% of your order</strong> &bull; Call <strong class="text-gold-bright">7006950655</strong> for delivery
+        </span>
+      </div>
+      <a href="tel:7006950655" class="inline-flex items-center gap-1.5 bg-gold hover:bg-gold-bright text-navy font-bold text-xs sm:text-sm px-4 py-1.5 rounded-full transition-all shadow-md shrink-0">
+        <i data-lucide="phone-call" class="w-3.5 h-3.5"></i>
+        <span>Call 7006950655</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- NAVIGATION BAR -->
+  <header class="bg-navy/95 backdrop-blur-md border-b border-white/10 sticky top-[68px] sm:top-[45px] z-40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Brand Identity -->
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-maroon to-maroon-dark border-2 border-gold flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform">
+          <span class="font-heritage text-2xl font-extrabold text-gold">V</span>
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="font-heritage text-2xl sm:text-3xl font-extrabold tracking-wider text-ivory">VATIKA</span>
+            <span class="text-[10px] font-bold uppercase tracking-widest px-2 py-0.5 rounded-full bg-gold/15 text-gold border border-gold/40">Est. 1996</span>
+          </div>
+          <p class="text-[11px] text-ivory/70 tracking-wide hidden sm:block">Kathua's Legendary Non-Veg Kitchen</p>
+        </div>
+      </a>
+
+      <!-- Desktop Links -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-ivory/85">
+        <a href="#heritage" class="hover:text-gold transition-colors">Our Heritage</a>
+        <a href="#bestsellers" class="hover:text-gold transition-colors">Bestsellers</a>
+        <a href="#menu" class="hover:text-gold transition-colors">Full Menu</a>
+        <a href="#contact" class="hover:text-gold transition-colors">Visit &amp; Contact</a>
+      </nav>
+
+      <!-- Action & Cart Drawer Trigger -->
+      <div class="flex items-center gap-3">
+        <button onclick="toggleCartDrawer(true)" class="relative inline-flex items-center gap-2 bg-maroon hover:bg-maroon-light border border-gold/60 text-ivory px-4 py-2.5 rounded-xl font-semibold text-sm transition-all shadow-md">
+          <i data-lucide="shopping-bag" class="w-4 h-4 text-gold"></i>
+          <span class="hidden sm:inline">Order Estimator</span>
+          <span id="nav-cart-count" class="inline-flex items-center justify-center min-w-[22px] h-[22px] px-1.5 rounded-full bg-gold text-navy text-xs font-extrabold">0</span>
+        </button>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="mobile-menu-btn" onclick="toggleMobileNav()" class="md:hidden p-2.5 rounded-xl bg-navy-light border border-white/10 text-ivory hover:text-gold" aria-label="Toggle Menu">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Dropdown -->
+    <div id="mobile-nav" class="hidden md:hidden bg-navy-light border-t border-white/10 px-4 py-4 space-y-3">
+      <a href="#heritage" onclick="toggleMobileNav()" class="block py-2 text-ivory/90 hover:text-gold font-medium">Our Heritage (Est. 1996)</a>
+      <a href="#bestsellers" onclick="toggleMobileNav()" class="block py-2 text-ivory/90 hover:text-gold font-medium">Signature Bestsellers</a>
+      <a href="#menu" onclick="toggleMobileNav()" class="block py-2 text-ivory/90 hover:text-gold font-medium">Full Menu &amp; Order Estimator</a>
+      <a href="#contact" onclick="toggleMobileNav()" class="block py-2 text-ivory/90 hover:text-gold font-medium">Location &amp; Contact</a>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="relative min-h-[86vh] flex items-center overflow-hidden bg-navy">
+    <!-- Hero Background Image with Dark Luxury Gradient Overlay -->
+    <div class="absolute inset-0 z-0">
+      <img
+        src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=1920&q=80"
+        onerror="this.onerror=null;this.src='https://placehold.co/1920x1080/2D070D/D4AF37?text=VATIKA+Restaurant+Est.+1996';"
+        alt="Sizzling Tandoori and Non-Veg Feast at Vatika Restaurant"
+        class="w-full h-full object-cover object-center opacity-40"
+      />
+      <div class="absolute inset-0 bg-gradient-to-r from-navy via-navy/90 to-maroon-dark/80"></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-navy via-transparent to-navy/60"></div>
+    </div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 grid lg:grid-cols-12 gap-12 items-center">
+      <!-- Left Hero Content -->
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex flex-wrap items-center gap-2 px-4 py-1.5 rounded-full bg-maroon/90 border border-gold/50 text-gold text-xs sm:text-sm font-semibold tracking-wider uppercase shadow-md">
+          <i data-lucide="award" class="w-4 h-4 text-gold-bright"></i>
+          <span>Established in 1996 &bull; Second-Generation Culinary Legacy</span>
+        </div>
+
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-ivory leading-[1.12] tracking-tight">
+          VATIKA — Serving <span class="text-transparent bg-clip-text bg-gradient-to-r from-gold via-gold-bright to-gold-light">Legendary Non-Veg</span> Since 1996
+        </h1>
+
+        <p class="text-base sm:text-lg text-ivory/85 max-w-2xl leading-relaxed">
+          For three decades on <strong class="text-ivory">Dream Park Road, Kathua</strong>, Vatika Restaurant has been the home of unforgettable non-vegetarian delicacies. Carried forward by the second generation with authentic spice blends—famous across the city for our crispy <strong class="text-gold-bright">Chilly Chicken</strong> and golden <strong class="text-gold-bright">Chicken Pakora</strong>.
+        </p>
+
+        <!-- Highlighted Delivery Policy Callout Pill -->
+        <div class="p-4 rounded-2xl bg-maroon-dark/90 border border-gold/50 flex flex-col sm:flex-row sm:items-center justify-between gap-3 max-w-2xl shadow-xl">
+          <div class="flex items-start sm:items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-gold/20 border border-gold/40 flex items-center justify-center text-gold-bright shrink-0 mt-0.5 sm:mt-0">
+              <i data-lucide="truck" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <p class="text-sm sm:text-base font-bold text-ivory">Delivery charges are 10% of your order</p>
+              <p class="text-xs sm:text-sm text-gold-light">Call <a href="tel:7006950655" class="underline font-bold">7006950655</a> for fast hot delivery anywhere in Kathua</p>
+            </div>
+          </div>
+          <a href="tel:7006950655" class="inline-flex items-center justify-center gap-2 bg-gold hover:bg-gold-bright text-navy font-extrabold text-sm px-5 py-2.5 rounded-xl transition-all shrink-0 shadow">
+            <i data-lucide="phone" class="w-4 h-4"></i>
+            <span>7006950655</span>
+          </a>
+        </div>
+
+        <!-- Primary Hero CTAs -->
+        <div class="flex flex-wrap items-center gap-4 pt-2">
+          <a href="#menu" class="inline-flex items-center gap-2 bg-gradient-to-r from-maroon to-maroon-light hover:from-maroon-light hover:to-maroon text-ivory border border-gold font-bold px-7 py-4 rounded-2xl text-base transition-all shadow-xl">
+            <span>Explore Full Menu</span>
+            <i data-lucide="utensils" class="w-5 h-5 text-gold"></i>
+          </a>
+          <a href="tel:7006950655" class="inline-flex items-center gap-2 bg-ivory text-navy hover:bg-gold-light font-extrabold px-7 py-4 rounded-2xl text-base transition-all shadow-xl">
+            <i data-lucide="phone-call" class="w-5 h-5 text-maroon"></i>
+            <span>Call 7006950655 to Order</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Hero Feature Showcase Card -->
+      <div class="lg:col-span-5">
+        <div class="relative rounded-3xl overflow-hidden bg-maroon-dark border-2 border-gold/50 p-3 gold-glow">
+          <div class="relative rounded-2xl overflow-hidden aspect-[4/3]">
+            <img
+              src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=1000&q=80"
+              onerror="this.onerror=null;this.src='https://placehold.co/800x600/4A0E17/FAF8F5?text=Signature+Chilly+Chicken+%26+Chicken+Pakora';"
+              alt="Vatika Famous Non-Veg Platter"
+              class="w-full h-full object-cover"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-navy via-navy/20 to-transparent"></div>
+            <div class="absolute top-3 left-3 bg-navy/90 backdrop-blur-md border border-gold/50 px-3 py-1 rounded-full text-xs font-bold text-gold">
+              #1 Most Ordered in Kathua
+            </div>
+            <div class="absolute bottom-4 left-4 right-4 flex items-end justify-between gap-2">
+              <div>
+                <p class="text-xs uppercase tracking-widest text-gold font-bold">Vatika House Signatures</p>
+                <h2 class="text-xl sm:text-2xl font-bold text-ivory">Chilly Chicken &amp; Chicken Pakora</h2>
+              </div>
+              <a href="#bestsellers" class="w-10 h-10 rounded-full bg-gold text-navy flex items-center justify-center hover:scale-105 transition-transform shrink-0" aria-label="View Bestsellers">
+                <i data-lucide="arrow-down-right" class="w-5 h-5"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Trust Metrics -->
+          <div class="grid grid-cols-3 gap-2 pt-3 text-center">
+            <div class="bg-navy/80 rounded-xl p-3 border border-white/10">
+              <p class="font-heritage text-xl sm:text-2xl font-extrabold text-gold">1996</p>
+              <p class="text-[11px] text-ivory/75 uppercase tracking-wider">Established</p>
+            </div>
+            <div class="bg-navy/80 rounded-xl p-3 border border-white/10">
+              <p class="font-heritage text-xl sm:text-2xl font-extrabold text-gold">2nd Gen</p>
+              <p class="text-[11px] text-ivory/75 uppercase tracking-wider">Family Legacy</p>
+            </div>
+            <div class="bg-navy/80 rounded-xl p-3 border border-white/10">
+              <p class="font-heritage text-xl sm:text-2xl font-extrabold text-gold">10%</p>
+              <p class="text-[11px] text-ivory/75 uppercase tracking-wider">Delivery Fee</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OUR HERITAGE SECTION (EST. 1996) -->
+  <section id="heritage" class="py-20 bg-ivory text-navy relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <!-- Image Collage -->
+        <div class="lg:col-span-6 grid grid-cols-2 gap-4">
+          <div class="space-y-4">
+            <div class="rounded-2xl overflow-hidden shadow-xl border-2 border-maroon/20 aspect-[4/5]">
+              <img
+                src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=800&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/600x750/4A0E17/FAF8F5?text=Crispy+Chicken+Pakora';"
+                alt="Golden Fried Chicken Pakora"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="bg-maroon text-ivory p-5 rounded-2xl shadow-lg border border-gold/40">
+              <p class="font-heritage text-3xl font-extrabold text-gold">30 Years</p>
+              <p class="text-xs sm:text-sm text-ivory/90 mt-1">Of authentic recipes &amp; trusted hospitality in Kathua, J&amp;K.</p>
+            </div>
+          </div>
+          <div class="space-y-4 pt-6">
+            <div class="bg-navy text-ivory p-5 rounded-2xl shadow-lg border border-gold/40">
+              <p class="text-xs uppercase tracking-widest text-gold font-bold">Second Generation</p>
+              <p class="font-heritage text-lg font-bold mt-1">Same Secret Masalas, Freshly Prepared Daily</p>
+            </div>
+            <div class="rounded-2xl overflow-hidden shadow-xl border-2 border-maroon/20 aspect-[4/5]">
+              <img
+                src="https://images.unsplash.com/photo-1610057099443-fde8c9d50919?auto=format&fit=crop&w=800&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/600x750/0F172A/D4AF37?text=Tandoori+Specialties';"
+                alt="Tandoori Non-Veg Delicacies"
+                class="w-full h-full object-cover"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- Heritage Story -->
+        <div class="lg:col-span-6 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-maroon/10 text-maroon font-bold text-xs uppercase tracking-widest">
+            <span>Our Story &bull; Since 1996</span>
+          </div>
+          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-maroon-dark leading-tight">
+            A Second-Generation Culinary Tradition in Kathua
+          </h2>
+          <p class="text-navy/80 text-base sm:text-lg leading-relaxed">
+            Founded in <strong>1996</strong> on <strong>Dream Park Road, near Excellence Tower, Kathua</strong>, <strong>VATIKA</strong> began with a clear promise: to serve bold, unadulterated North Indian and Indo-Chinese non-vegetarian flavors cooked fresh to order.
+          </p>
+          <p class="text-navy/80 text-base leading-relaxed">
+            Today, proudly led by the <strong>second generation</strong> of our family, Vatika continues to honor the exact spice blends, marination craft, and generous portions that made our kitchen a household name. Whether you dine with family or order piping-hot food to your doorstep, every plate carries the pride of 1996.
+          </p>
+
+          <div class="grid sm:grid-cols-2 gap-4 pt-2">
+            <div class="p-4 rounded-2xl bg-ivory-dark border border-maroon/15 flex items-start gap-3">
+              <div class="w-10 h-10 rounded-xl bg-maroon text-gold flex items-center justify-center shrink-0">
+                <i data-lucide="flame" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h3 class="font-bold text-navy text-base">Signature Spice Craft</h3>
+                <p class="text-xs text-navy/75 mt-1">Hand-ground masalas &amp; fresh cuts marinated to perfection.</p>
+              </div>
+            </div>
+            <div class="p-4 rounded-2xl bg-ivory-dark border border-maroon/15 flex items-start gap-3">
+              <div class="w-10 h-10 rounded-xl bg-maroon text-gold flex items-center justify-center shrink-0">
+                <i data-lucide="map-pin" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h3 class="font-bold text-navy text-base">Heart of Kathua</h3>
+                <p class="text-xs text-navy/75 mt-1">Dream Park Road, Near Excellence Tower, Kathua (J&amp;K).</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SIGNATURE BESTSELLERS SPOTLIGHT -->
+  <section id="bestsellers" class="py-20 bg-gradient-to-b from-navy via-maroon-dark to-navy border-y border-gold/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14 space-y-3">
+        <span class="inline-block px-4 py-1 rounded-full bg-gold/15 border border-gold/40 text-gold text-xs font-bold uppercase tracking-widest">
+          Vatika's Hall of Fame
+        </span>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-ivory">
+          Our Most-Selling Non-Veg Signatures
+        </h2>
+        <p class="text-ivory/80 text-base sm:text-lg">
+          Loved across generations in Kathua—add our bestsellers directly to your order calculator below.
+        </p>
+      </div>
+
+      <!-- Top 2 Flagship Heroes: Chilly Chicken & Chicken Pakora -->
+      <div class="grid md:grid-cols-2 gap-8 mb-10">
+        <!-- Flagship 1: Chilly Chicken -->
+        <div class="dish-card group rounded-3xl overflow-hidden bg-navy border-2 border-gold/60 shadow-2xl flex flex-col">
+          <div class="relative h-72 sm:h-80 overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1525755662778-989d0524087e?auto=format&fit=crop&w=1000&q=80"
+              onerror="this.onerror=null;this.src='https://placehold.co/800x600/4A0E17/D4AF37?text=Vatika+Chilly+Chicken';"
+              alt="Vatika Famous Chilly Chicken"
+              class="dish-img w-full h-full object-cover transition-transform duration-500"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-navy via-navy/25 to-transparent"></div>
+            <div class="absolute top-4 left-4 flex items-center gap-2">
+              <span class="px-3.5 py-1 rounded-full bg-gold text-navy font-extrabold text-xs uppercase tracking-wider shadow">
+                &#9733; #1 Bestseller
+              </span>
+              <span class="px-3 py-1 rounded-full bg-maroon/90 border border-gold/40 text-ivory font-semibold text-xs">
+                Indo-Chinese Classic
+              </span>
+            </div>
+            <div class="absolute bottom-4 left-6 right-6 flex items-end justify-between">
+              <div>
+                <h3 class="text-2xl sm:text-3xl font-extrabold text-ivory">Chilly Chicken (Dry / Gravy)</h3>
+                <p class="text-gold-light text-sm font-medium">Vatika's Most Famous Specialty Since 1996</p>
+              </div>
+              <span class="text-2xl sm:text-3xl font-extrabold text-gold font-heritage">&#8377;280</span>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-5 bg-gradient-to-b from-navy to-navy-light">
+            <p class="text-ivory/80 text-sm sm:text-base leading-relaxed">
+              Tender, golden-seared chicken chunks wok-tossed on high flame with crisp capsicum, onions, fresh ginger-garlic, and Vatika's signature fiery house chilly glaze.
+            </p>
+            <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-white/10">
+              <button onclick="addToOrder('chilly-chicken')" class="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 bg-gold hover:bg-gold-bright text-navy font-extrabold px-6 py-3 rounded-xl transition-all shadow-md">
+                <i data-lucide="plus-circle" class="w-4 h-4"></i>
+                <span>Add to Order (&#8377;280)</span>
+              </button>
+              <a href="tel:7006950655" class="inline-flex items-center gap-1.5 text-sm font-bold text-gold hover:text-gold-bright">
+                <i data-lucide="phone" class="w-4 h-4"></i>
+                <span>Order by Call</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Flagship 2: Chicken Pakora -->
+        <div class="dish-card group rounded-3xl overflow-hidden bg-navy border-2 border-gold/60 shadow-2xl flex flex-col">
+          <div class="relative h-72 sm:h-80 overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=1000&q=80"
+              onerror="this.onerror=null;this.src='https://placehold.co/800x600/4A0E17/D4AF37?text=Vatika+Chicken+Pakora';"
+              alt="Vatika Famous Chicken Pakora"
+              class="dish-img w-full h-full object-cover transition-transform duration-500"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-navy via-navy/25 to-transparent"></div>
+            <div class="absolute top-4 left-4 flex items-center gap-2">
+              <span class="px-3.5 py-1 rounded-full bg-gold text-navy font-extrabold text-xs uppercase tracking-wider shadow">
+                &#9733; Top Selling Starter
+              </span>
+              <span class="px-3 py-1 rounded-full bg-maroon/90 border border-gold/40 text-ivory font-semibold text-xs">
+                Crispy &amp; Juicy
+              </span>
+            </div>
+            <div class="absolute bottom-4 left-6 right-6 flex items-end justify-between">
+              <div>
+                <h3 class="text-2xl sm:text-3xl font-extrabold text-ivory">Vatika Special Chicken Pakora</h3>
+                <p class="text-gold-light text-sm font-medium">Golden Punjabi-Style Spiced Chicken Fritters</p>
+              </div>
+              <span class="text-2xl sm:text-3xl font-extrabold text-gold font-heritage">&#8377;260</span>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-5 bg-gradient-to-b from-navy to-navy-light">
+            <p class="text-ivory/80 text-sm sm:text-base leading-relaxed">
+              Succulent chicken pieces marinated overnight in roasted cumin, carom seeds, ginger, and secret family spices, fried crisp to order and served with mint chutney &amp; chaat masala.
+            </p>
+            <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-white/10">
+              <button onclick="addToOrder('chicken-pakora')" class="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 bg-gold hover:bg-gold-bright text-navy font-extrabold px-6 py-3 rounded-xl transition-all shadow-md">
+                <i data-lucide="plus-circle" class="w-4 h-4"></i>
+                <span>Add to Order (&#8377;260)</span>
+              </button>
+              <a href="tel:7006950655" class="inline-flex items-center gap-1.5 text-sm font-bold text-gold hover:text-gold-bright">
+                <i data-lucide="phone" class="w-4 h-4"></i>
+                <span>Order by Call</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Secondary Favorites Row: Chicken Biryani & Butter Chicken -->
+      <div class="grid md:grid-cols-2 gap-6">
+        <!-- Favorite 3: Chicken Biryani -->
+        <div class="dish-card rounded-2xl bg-navy-light/90 border border-white/15 hover:border-gold/50 p-4 flex flex-col sm:flex-row items-center gap-5 transition-all">
+          <div class="w-full sm:w-36 h-36 rounded-xl overflow-hidden shrink-0">
+            <img
+              src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=600&q=80"
+              onerror="this.onerror=null;this.src='https://placehold.co/400x400/4A0E17/FAF8F5?text=Chicken+Biryani';"
+              alt="Vatika Famous Chicken Biryani"
+              class="dish-img w-full h-full object-cover transition-transform duration-500"
+            />
+          </div>
+          <div class="flex-1 space-y-2 text-center sm:text-left">
+            <div class="flex flex-wrap items-center justify-center sm:justify-between gap-2">
+              <h3 class="text-xl font-bold text-ivory">Vatika Famous Chicken Biryani</h3>
+              <span class="text-xl font-extrabold text-gold font-heritage">&#8377;250</span>
+            </div>
+            <p class="text-xs sm:text-sm text-ivory/75">Fragrant aged basmati rice slow-cooked on dum with spiced tender chicken, caramelized onions, and saffron.</p>
+            <button onclick="addToOrder('chicken-biryani')" class="inline-flex items-center gap-1.5 bg-maroon hover:bg-maroon-light border border-gold/50 text-ivory text-xs font-bold px-4 py-2 rounded-lg transition-all">
+              <i data-lucide="plus" class="w-3.5 h-3.5 text-gold"></i>
+              <span>Add to Order</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Favorite 4: Butter Chicken -->
+        <div class="dish-card rounded-2xl bg-navy-light/90 border border-white/15 hover:border-gold/50 p-4 flex flex-col sm:flex-row items-center gap-5 transition-all">
+          <div class="w-full sm:w-36 h-36 rounded-xl overflow-hidden shrink-0">
+            <img
+              src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=600&q=80"
+              onerror="this.onerror=null;this.src='https://placehold.co/400x400/4A0E17/FAF8F5?text=Butter+Chicken';"
+              alt="Classic Butter Chicken"
+              class="dish-img w-full h-full object-cover transition-transform duration-500"
+            />
+          </div>
+          <div class="flex-1 space-y-2 text-center sm:text-left">
+            <div class="flex flex-wrap items-center justify-center sm:justify-between gap-2">
+              <h3 class="text-xl font-bold text-ivory">Royal Butter Chicken</h3>
+              <span class="text-xl font-extrabold text-gold font-heritage">&#8377;320</span>
+            </div>
+            <p class="text-xs sm:text-sm text-ivory/75">Charcoal-roasted tandoori chicken simmered in a velvety tomato, butter, and fenugreek (kasuri methi) gravy.</p>
+            <button onclick="addToOrder('butter-chicken')" class="inline-flex items-center gap-1.5 bg-maroon hover:bg-maroon-light border border-gold/50 text-ivory text-xs font-bold px-4 py-2 rounded-lg transition-all">
+              <i data-lucide="plus" class="w-3.5 h-3.5 text-gold"></i>
+              <span>Add to Order</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE MENU & LIVE 10% DELIVERY ORDER ESTIMATOR -->
+  <section id="menu" class="py-20 bg-ivory text-navy">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <span class="inline-block px-3.5 py-1 rounded-full bg-maroon/10 text-maroon font-bold text-xs uppercase tracking-widest mb-2">
+            Freshly Prepared to Order
+          </span>
+          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-maroon-dark">
+            Vatika Complete Menu
+          </h2>
+        </div>
+        <div class="p-3.5 rounded-2xl bg-maroon text-ivory border border-gold/60 shadow-md max-w-md">
+          <p class="text-xs sm:text-sm font-semibold">
+            <span class="text-gold-bright font-bold">Delivery Note:</span> Delivery charges are <span class="underline decoration-gold font-bold">10% of your order</span>. Call <a href="tel:7006950655" class="text-gold-bright font-extrabold underline">7006950655</a> for delivery.
+          </p>
+        </div>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div id="menu-tabs" class="flex flex-wrap gap-2.5 mb-10">
+        <button onclick="filterMenu('all')" data-cat="all" class="menu-tab active px-5 py-2.5 rounded-xl font-bold text-sm transition-all bg-maroon text-gold shadow-md">
+          All Items
+        </button>
+        <button onclick="filterMenu('starters')" data-cat="starters" class="menu-tab px-5 py-2.5 rounded-xl font-bold text-sm transition-all bg-ivory-dark text-navy hover:bg-maroon/10">
+          Non-Veg Starters &amp; Bestsellers
+        </button>
+        <button onclick="filterMenu('nonveg-main')" data-cat="nonveg-main" class="menu-tab px-5 py-2.5 rounded-xl font-bold text-sm transition-all bg-ivory-dark text-navy hover:bg-maroon/10">
+          Non-Veg Main Course
+        </button>
+        <button onclick="filterMenu('veg-main')" data-cat="veg-main" class="menu-tab px-5 py-2.5 rounded-xl font-bold text-sm transition-all bg-ivory-dark text-navy hover:bg-maroon/10">
+          Veg Course
+        </button>
+        <button onclick="filterMenu('biryani')" data-cat="biryani" class="menu-tab px-5 py-2.5 rounded-xl font-bold text-sm transition-all bg-ivory-dark text-navy hover:bg-maroon/10">
+          Rice &amp; Biryani
+        </button>
+        <button onclick="filterMenu('breads')" data-cat="breads" class="menu-tab px-5 py-2.5 rounded-xl font-bold text-sm transition-all bg-ivory-dark text-navy hover:bg-maroon/10">
+          Roti &amp; Naan
+        </button>
+      </div>
+
+      <!-- Main Grid: Menu Items (Left 8 cols) + Sticky Order Calculator (Right 4 cols) -->
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        <!-- Menu Items List -->
+        <div id="menu-grid" class="lg:col-span-8 grid sm:grid-cols-2 gap-5">
+          <!-- Populated dynamically by JavaScript -->
+        </div>
+
+        <!-- Embedded Live Order Estimator Card -->
+        <aside class="lg:col-span-4 lg:sticky lg:top-36 rounded-3xl bg-navy text-ivory border-2 border-gold/60 p-6 shadow-2xl">
+          <div class="flex items-center justify-between pb-4 border-b border-white/15">
+            <div class="flex items-center gap-2.5">
+              <div class="w-9 h-9 rounded-xl bg-maroon border border-gold/50 flex items-center justify-center text-gold">
+                <i data-lucide="receipt" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h3 class="text-xl font-extrabold text-ivory">Your Order Estimator</h3>
+                <p class="text-xs text-ivory/70">Includes automatic 10% delivery fee</p>
+              </div>
+            </div>
+            <button onclick="clearOrder()" class="text-xs text-gold hover:underline font-semibold">Clear</button>
+          </div>
+
+          <!-- Selected Items Container -->
+          <div id="embedded-cart-items" class="py-4 space-y-3 max-h-72 overflow-y-auto pr-1">
+            <!-- Populated by JS -->
+          </div>
+
+          <!-- Totals Breakdown -->
+          <div class="pt-4 border-t border-white/15 space-y-2.5 text-sm">
+            <div class="flex justify-between text-ivory/80">
+              <span>Item Subtotal</span>
+              <span id="emb-subtotal" class="font-bold text-ivory">&#8377;0</span>
+            </div>
+            <div class="flex justify-between text-gold-light">
+              <span class="flex items-center gap-1">
+                <span>Delivery Charges (10%)</span>
+              </span>
+              <span id="emb-delivery" class="font-bold">&#8377;0</span>
+            </div>
+            <div class="flex justify-between items-center pt-3 border-t border-white/15 text-lg font-extrabold">
+              <span class="text-ivory">Estimated Total</span>
+              <span id="emb-total" class="text-2xl text-gold font-heritage">&#8377;0</span>
+            </div>
+          </div>
+
+          <!-- Delivery Policy Reminder Box -->
+          <div class="mt-4 p-3 rounded-xl bg-maroon-dark border border-gold/40 text-xs text-ivory/90 text-center">
+            Delivery charges are <strong class="text-gold-bright">10% of your order</strong>. Call <strong class="text-gold-bright">7006950655</strong> for delivery.
+          </div>
+
+          <!-- Direct Action Buttons -->
+          <div class="mt-5 space-y-2.5">
+            <a href="tel:7006950655" class="w-full inline-flex items-center justify-center gap-2 bg-gold hover:bg-gold-bright text-navy font-extrabold py-3.5 px-4 rounded-xl transition-all shadow-lg text-sm">
+              <i data-lucide="phone-call" class="w-4 h-4"></i>
+              <span>Call 7006950655 to Place Order</span>
+            </a>
+            <button onclick="copyOrderSummary()" class="w-full inline-flex items-center justify-center gap-2 bg-maroon hover:bg-maroon-light border border-gold/50 text-ivory font-bold py-3 px-4 rounded-xl transition-all text-xs sm:text-sm">
+              <i data-lucide="copy" class="w-4 h-4 text-gold"></i>
+              <span>Copy Order List to Share</span>
+            </button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT, LOCATION & HOURS FOOTER -->
+  <footer id="contact" class="bg-navy-dark bg-navy text-ivory border-t-2 border-gold/40">
+    <!-- Pre-Footer Call Banner -->
+    <div class="bg-gradient-to-r from-maroon-dark via-maroon to-maroon-dark border-b border-gold/30">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col lg:flex-row items-center justify-between gap-6 text-center lg:text-left">
+        <div class="space-y-1.5">
+          <p class="text-xs font-bold uppercase tracking-widest text-gold">Craving Vatika's Chilly Chicken or Chicken Pakora?</p>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-ivory">
+            Delivery charges are 10% of your order &bull; Call 7006950655 for delivery
+          </h2>
+        </div>
+        <div class="flex flex-wrap items-center justify-center gap-3 shrink-0">
+          <a href="tel:7006950655" class="inline-flex items-center gap-2 bg-gold hover:bg-gold-bright text-navy font-extrabold px-6 py-3.5 rounded-2xl shadow-lg transition-all">
+            <i data-lucide="phone-call" class="w-5 h-5"></i>
+            <span>Call 7006950655</span>
+          </a>
+          <a href="tel:7889555424" class="inline-flex items-center gap-2 bg-navy hover:bg-navy-light border border-gold/50 text-ivory font-bold px-6 py-3.5 rounded-2xl transition-all">
+            <i data-lucide="phone" class="w-4 h-4 text-gold"></i>
+            <span>Alt: 7889555424</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Footer Details -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 grid md:grid-cols-2 lg:grid-cols-4 gap-10">
+      <!-- Brand Column -->
+      <div class="space-y-4">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-maroon border border-gold flex items-center justify-center">
+            <span class="font-heritage text-xl font-extrabold text-gold">V</span>
+          </div>
+          <div>
+            <span class="font-heritage text-2xl font-extrabold text-ivory tracking-wider">VATIKA</span>
+            <p class="text-[11px] text-gold uppercase tracking-widest font-semibold">Established 1996</p>
+          </div>
+        </div>
+        <p class="text-sm text-ivory/75 leading-relaxed">
+          A second-generation family culinary institution in Kathua, Jammu &amp; Kashmir. Celebrated for authentic non-veg delicacies, Chilly Chicken, and Chicken Pakora.
+        </p>
+      </div>
+
+      <!-- Location Column -->
+      <div class="space-y-4">
+        <h3 class="text-lg font-bold text-gold">Restaurant Address</h3>
+        <div class="flex items-start gap-3 text-sm text-ivory/85">
+          <i data-lucide="map-pin" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>
+          <div>
+            <p class="font-semibold text-ivory">VATIKA Restaurant</p>
+            <p>Dream Park Road, Near Excellence Tower</p>
+            <p>Kathua, Jammu &amp; Kashmir</p>
+          </div>
+        </div>
+        <a
+          href="https://maps.google.com/?q=Dream+Park+Road+Excellence+Tower+Kathua+Jammu+and+Kashmir"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-1.5 text-xs font-bold text-gold hover:underline"
+        >
+          <span>Open in Google Maps</span>
+          <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+        </a>
+      </div>
+
+      <!-- Contact & Delivery Column -->
+      <div class="space-y-4">
+        <h3 class="text-lg font-bold text-gold">Order &amp; Contact</h3>
+        <ul class="space-y-3 text-sm text-ivory/85">
+          <li class="flex items-center gap-3">
+            <i data-lucide="phone-call" class="w-4 h-4 text-gold shrink-0"></i>
+            <div>
+              <span class="text-xs text-ivory/60 block">Primary Delivery Line</span>
+              <a href="tel:7006950655" class="font-bold text-ivory hover:text-gold text-base">7006950655</a>
+            </div>
+          </li>
+          <li class="flex items-center gap-3">
+            <i data-lucide="phone" class="w-4 h-4 text-gold shrink-0"></i>
+            <div>
+              <span class="text-xs text-ivory/60 block">Alternate Contact</span>
+              <a href="tel:7889555424" class="font-bold text-ivory hover:text-gold">7889555424</a>
+            </div>
+          </li>
+          <li class="flex items-center gap-3">
+            <i data-lucide="mail" class="w-4 h-4 text-gold shrink-0"></i>
+            <div>
+              <span class="text-xs text-ivory/60 block">Email Inquiries</span>
+              <a href="mailto:khullarvidhanshu@gmail.com" class="font-medium text-ivory hover:text-gold break-all">khullarvidhanshu@gmail.com</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Hours & Policy Column -->
+      <div class="space-y-4">
+        <h3 class="text-lg font-bold text-gold">Hours &amp; Delivery Policy</h3>
+        <div class="text-sm text-ivory/85 space-y-2">
+          <p><strong class="text-ivory">Open Daily:</strong> 12:00 PM – 11:00 PM</p>
+          <p><strong class="text-ivory">Dine-In &amp; Takeaway:</strong> Available all day</p>
+        </div>
+        <div class="p-3.5 rounded-2xl bg-maroon/70 border border-gold/40 text-xs text-ivory leading-relaxed">
+          <strong class="text-gold-bright block mb-1">Home Delivery Policy:</strong>
+          Delivery charges are <strong>10% of your order</strong>. Call <strong>7006950655</strong> for delivery.
+        </div>
+      </div>
+    </div>
+
+    <!-- Copyright Strip -->
+    <div class="border-t border-white/10 py-6 text-center text-xs text-ivory/60 px-4">
+      &copy; <span id="year"></span> VATIKA Restaurant (Est. 1996) &bull; Dream Park Road, Near Excellence Tower, Kathua, J&amp;K. All Rights Reserved.
+    </div>
+  </footer>
+
+  <!-- SLIDE-OUT MOBILE / QUICK CART DRAWER -->
+  <div id="cart-drawer" class="fixed inset-0 z-50 hidden">
+    <div onclick="toggleCartDrawer(false)" class="absolute inset-0 bg-black/70 backdrop-blur-sm"></div>
+    <div class="relative ml-auto w-full max-w-md h-full bg-navy border-l-2 border-gold/60 text-ivory flex flex-col justify-between p-6 shadow-2xl">
+      <div>
+        <div class="flex items-center justify-between pb-4 border-b border-white/15">
+          <div>
+            <h3 class="text-2xl font-extrabold text-ivory">Vatika Order Summary</h3>
+            <p class="text-xs text-gold">10% Delivery Charge Auto-Calculated</p>
+          </div>
+          <button onclick="toggleCartDrawer(false)" class="p-2 rounded-xl bg-navy-light text-ivory hover:text-gold" aria-label="Close Order Drawer">
+            <i data-lucide="x" class="w-5 h-5"></i>
+          </button>
+        </div>
+
+        <div id="drawer-cart-items" class="py-5 space-y-3 max-h-[52vh] overflow-y-auto pr-1">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <div class="pt-4 border-t border-white/15 space-y-3">
+        <div class="flex justify-between text-sm text-ivory/80">
+          <span>Item Subtotal</span>
+          <span id="drw-subtotal" class="font-bold text-ivory">&#8377;0</span>
+        </div>
+        <div class="flex justify-between text-sm text-gold-light">
+          <span>Delivery Charges (10% of order)</span>
+          <span id="drw-delivery" class="font-bold">&#8377;0</span>
+        </div>
+        <div class="flex justify-between items-center pt-2 border-t border-white/15 text-lg font-extrabold">
+          <span>Total Payable</span>
+          <span id="drw-total" class="text-2xl text-gold font-heritage">&#8377;0</span>
+        </div>
+
+        <p class="text-xs text-center text-ivory/85 bg-maroon-dark border border-gold/40 rounded-xl p-2.5">
+          Delivery charges are <strong class="text-gold-bright">10% of your order</strong>. Call <strong class="text-gold-bright">7006950655</strong> for delivery.
+        </p>
+
+        <a href="tel:7006950655" class="w-full inline-flex items-center justify-center gap-2 bg-gold hover:bg-gold-bright text-navy font-extrabold py-3.5 rounded-xl shadow-lg text-sm">
+          <i data-lucide="phone-call" class="w-4 h-4"></i>
+          <span>Call 7006950655 for Delivery</span>
+        </a>
+        <button onclick="copyOrderSummary()" class="w-full inline-flex items-center justify-center gap-2 bg-maroon hover:bg-maroon-light border border-gold/50 text-ivory font-bold py-3 rounded-xl text-xs">
+          <i data-lucide="copy" class="w-4 h-4 text-gold"></i>
+          <span>Copy Order Summary</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION BANNER (No alert() used) -->
+  <div id="toast-box" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-all duration-300">
+    <div id="toast-msg" class="bg-maroon-dark border border-gold text-ivory px-5 py-3 rounded-full shadow-2xl text-xs sm:text-sm font-bold flex items-center gap-2">
+      <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-bright"></i>
+      <span id="toast-text">Added to your order!</span>
+    </div>
+  </div>
+
+  <!-- INTERACTIVE MENU & ORDER LOGIC -->
+  <script>
+    // Complete Vatika Restaurant Menu Data
+    const MENU_ITEMS = [
+      {
+        id: 'chilly-chicken',
+        name: 'Chilly Chicken (Dry / Gravy)',
+        category: 'starters',
+        type: 'non-veg',
+        price: 280,
+        bestseller: true,
+        desc: 'Vatika #1 bestseller. Crispy boneless chicken wok-tossed in fiery garlic-chilly sauce with peppers & onions.',
+        img: 'https://images.unsplash.com/photo-1525755662778-989d0524087e?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        id: 'chicken-pakora',
+        name: 'Vatika Chicken Pakora',
+        category: 'starters',
+        type: 'non-veg',
+        price: 260,
+        bestseller: true,
+        desc: 'Most-selling crispy Punjabi-style spiced chicken fritters served hot with mint chutney & chaat masala.',
+        img: 'https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        id: 'tandoori-chicken',
+        name: 'Tandoori Chicken (Half / Full)',
+        category: 'starters',
+        type: 'non-veg',
+        price: 300,
+        bestseller: false,
+        desc: 'Classic yogurt and Kashmiri chilly marinated chicken roasted over glowing charcoal in our clay tandoor.',
+        img: 'https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        id: 'chicken-tikka',
+        name: 'Roasted Chicken Tikka (8 Pcs)',
+        category: 'starters',
+        type: 'non-veg',
+        price: 290,
+        bestseller: false,
+        desc: 'Juicy boneless chicken morsels marinated in hung curd, ginger, garlic, and aromatic tandoori spices.',
+        img: 'https://images.unsplash.com/photo-1610057099443-fde8c9d50919?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        id: 'butter-chicken',
+        name: 'Royal Butter Chicken',
+        category: 'nonveg-main',
+        type: 'non-veg',
+        price: 320,
+        bestseller: true,
+        desc: 'Tandoor-grilled chicken simmered in rich, creamy tomato-butter gravy finished with kasuri methi.',
+        img: 'https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        id: 'kadhai-chicken',
+        name: 'Kadhai Chicken',
+        category: 'nonveg-main',
+        type: 'non-veg',
+        price: 310,
+        bestseller: false,
+        desc: 'Succulent chicken cooked in an iron wok with freshly crushed coriander seeds, red chillies, and bell peppers.',
+        img: 'https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        id: 'chicken-curry',
+        name: 'Vatika Homestyle Chicken Curry',
+        category: 'nonveg-main',
+        type: 'non-veg',
+        price: 290,
+        bestseller: false,
+        desc: 'Traditional slow-simmered North Indian onion-tomato gravy infused with our 1996 heritage garam masala.',
+        img: 'https://images.unsplash.com/photo-1588166524941-3bf61a9c41db?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        id: 'mutton-rogan-josh',
+        name: 'Kashmiri Mutton Rogan Josh',
+        category: 'nonveg-main',
+        type: 'non-veg',
+        price: 380,
+        bestseller: false,
+        desc: 'Tender bone-in mutton slow-braised with aromatic fennel, dry ginger, and rich Kashmiri red chilly gravy.',
+        img: 'https://images.unsplash.com/photo-1545247181-516773cae754?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        id: 'chicken-biryani',
+        name: 'Vatika Famous Chicken Biryani',
+        category: 'biryani',
+        type: 'non-veg',
+        price: 250,
+        bestseller: true,
+        desc: 'Long-grain basmati rice layered with spiced chicken, caramelized onions, fresh mint, and raita.',
+        img: 'https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        id: 'veg-biryani',
+        name: 'Subz Dum Veg Biryani',
+        category: 'biryani',
+        type: 'veg',
+        price: 190,
+        bestseller: false,
+        desc: 'Fragrant basmati rice cooked with garden vegetables, paneer cubes, saffron, and whole spices.',
+        img: 'https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        id: 'paneer-tikka',
+        name: 'Tandoori Paneer Tikka',
+        category: 'veg-main',
+        type: 'veg',
+        price: 230,
+        bestseller: false,
+        desc: 'Soft cottage cheese cubes marinated in spiced yogurt and char-grilled with onions and capsicum.',
+        img: 'https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        id: 'dal-makhani',
+        name: 'Dal Makhani (Overnight Simmered)',
+        category: 'veg-main',
+        type: 'veg',
+        price: 210,
+        bestseller: false,
+        desc: 'Whole black lentils slow-cooked overnight with tomatoes, ginger, white butter, and cream.',
+        img: 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        id: 'shahi-paneer',
+        name: 'Shahi Paneer',
+        category: 'veg-main',
+        type: 'veg',
+        price: 240,
+        bestseller: false,
+        desc: 'Cottage cheese simmered in a mildly sweet, aromatic cashew and tomato velvet gravy.',
+        img: 'https://images.unsplash.com/photo-1631452180775-7c5d27d9b3b2?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        id: 'butter-naan',
+        name: 'Butter Naan',
+        category: 'breads',
+        type: 'veg',
+        price: 45,
+        bestseller: false,
+        desc: 'Soft leavened tandoori flatbread brushed generously with pure butter.',
+        img: 'https://images.unsplash.com/photo-1626074353765-517a681e40be?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        id: 'garlic-naan',
+        name: 'Garlic Naan',
+        category: 'breads',
+        type: 'veg',
+        price: 60,
+        bestseller: false,
+        desc: 'Tandoori naan topped with minced fresh garlic, coriander leaves, and butter.',
+        img: 'https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        id: 'tandoori-roti',
+        name: 'Tandoori Roti',
+        category: 'breads',
+        type: 'veg',
+        price: 20,
+        bestseller: false,
+        desc: 'Crisp whole-wheat flatbread baked fresh inside our clay oven.',
+        img: 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=600&q=80'
+      }
+    ];
+
+    // Pre-populate cart with Vatika's 2 signature items so visitor sees the 10% delivery calculation immediately
+    let orderCart = {
+      'chilly-chicken': 1,
+      'chicken-pakora': 1
+    };
+
+    let activeCategory = 'all';
+
+    // Render Menu Grid
+    function renderMenu() {
+      const grid = document.getElementById('menu-grid');
+      const filtered = activeCategory === 'all'
+        ? MENU_ITEMS
+        : MENU_ITEMS.filter(item => item.category === activeCategory);
+
+      grid.innerHTML = filtered.map(item => {
+        const qty = orderCart[item.id] || 0;
+        const badgeColor = item.type === 'non-veg'
+          ? 'border-red-600 text-red-600'
+          : 'border-emerald-600 text-emerald-600';
+        const dotColor = item.type === 'non-veg' ? 'bg-red-600' : 'bg-emerald-600';
+
+        return `
+          <div class="dish-card bg-white rounded-2xl overflow-hidden border border-maroon/15 shadow-md hover:shadow-xl transition-all flex flex-col justify-between">
+            <div>
+              <div class="relative h-44 overflow-hidden bg-maroon-dark">
+                <img
+                  src="${item.img}"
+                  onerror="this.onerror=null;this.src='https://placehold.co/600x400/4A0E17/FAF8F5?text=${encodeURIComponent(item.name)}';"
+                  alt="${item.name}"
+                  class="dish-img w-full h-full object-cover transition-transform duration-500"
+                />
+                <div class="absolute top-3 left-3 flex items-center gap-1.5">
+                  <span class="w-5 h-5 rounded bg-white/95 border ${badgeColor} flex items-center justify-center shadow-sm" title="${item.type === 'non-veg' ? 'Non-Veg' : 'Pure Veg'}">
+                    <span class="w-2.5 h-2.5 rounded-full ${dotColor}"></span>
+                  </span>
+                  ${item.bestseller ? `<span class="px-2.5 py-0.5 rounded-full bg-gold text-navy font-extrabold text-[10px] uppercase tracking-wider shadow">Bestseller</span>` : ''}
+                </div>
+                <div class="absolute bottom-2.5 right-2.5 bg-navy/95 text-gold font-heritage font-extrabold text-lg px-3 py-0.5 rounded-lg border border-gold/40">
+                  &#8377;${item.price}
+                </div>
+              </div>
+              <div class="p-4">
+                <h3 class="font-bold text-lg text-navy leading-snug">${item.name}</h3>
+                <p class="text-xs text-navy/70 mt-1.5 leading-relaxed">${item.desc}</p>
+              </div>
+            </div>
+
+            <div class="px-4 pb-4 pt-2 flex items-center justify-between border-t border-navy/5">
+              ${qty === 0 ? `
+                <button onclick="addToOrder('${item.id}')" class="w-full inline-flex items-center justify-center gap-1.5 bg-maroon hover:bg-maroon-light text-ivory font-bold text-xs py-2.5 px-4 rounded-xl transition-all">
+                  <i data-lucide="plus" class="w-4 h-4 text-gold"></i>
+                  <span>Add to Order</span>
+                </button>
+              ` : `
+                <div class="w-full flex items-center justify-between bg-ivory-dark border border-maroon/20 rounded-xl px-2 py-1">
+                  <button onclick="updateQty('${item.id}', -1)" class="w-8 h-8 rounded-lg bg-white text-maroon font-extrabold hover:bg-maroon hover:text-white transition-colors flex items-center justify-center shadow-sm" aria-label="Decrease quantity">-</button>
+                  <span class="font-extrabold text-sm text-navy">${qty} in order</span>
+                  <button onclick="updateQty('${item.id}', 1)" class="w-8 h-8 rounded-lg bg-maroon text-gold font-extrabold hover:bg-maroon-light transition-colors flex items-center justify-center shadow-sm" aria-label="Increase quantity">+</button>
+                </div>
+              `}
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      lucide.createIcons();
+    }
+
+    // Filter Menu Tabs
+    function filterMenu(category) {
+      activeCategory = category;
+      document.querySelectorAll('.menu-tab').forEach(btn => {
+        if (btn.dataset.cat === category) {
+          btn.classList.remove('bg-ivory-dark', 'text-navy');
+          btn.classList.add('bg-maroon', 'text-gold', 'shadow-md');
+        } else {
+          btn.classList.remove('bg-maroon', 'text-gold', 'shadow-md');
+          btn.classList.add('bg-ivory-dark', 'text-navy');
+        }
+      });
+      renderMenu();
+    }
+
+    // Add item to order
+    function addToOrder(id) {
+      orderCart[id] = (orderCart[id] || 0) + 1;
+      const item = MENU_ITEMS.find(i => i.id === id);
+      updateCartUI();
+      renderMenu();
+      showToast(`Added ${item ? item.name : 'item'} to your order`);
+    }
+
+    // Increment or decrement item quantity
+    function updateQty(id, delta) {
+      if (!orderCart[id]) return;
+      orderCart[id] += delta;
+      if (orderCart[id] <= 0) {
+        delete orderCart[id];
+      }
+      updateCartUI();
+      renderMenu();
+    }
+
+    // Clear entire order
+    function clearOrder() {
+      orderCart = {};
+      updateCartUI();
+      renderMenu();
+      showToast('Order estimator cleared');
+    }
+
+    // Update both Embedded Order Estimator and Slide-Out Drawer
+    function updateCartUI() {
+      const entries = Object.entries(orderCart);
+      let totalCount = 0;
+      let subtotal = 0;
+
+      const htmlList = entries.length === 0
+        ? `<div class="text-center py-8 text-ivory/60 text-sm">
+             <p>Your order list is currently empty.</p>
+             <p class="text-xs text-gold mt-1">Add Chilly Chicken, Chicken Pakora, or any dish from the menu!</p>
+           </div>`
+        : entries.map(([id, qty]) => {
+            const item = MENU_ITEMS.find(i => i.id === id);
+            if (!item) return '';
+            totalCount += qty;
+            const lineTotal = item.price * qty;
+            subtotal += lineTotal;
+            return `
+              <div class="flex items-center justify-between gap-2 bg-navy-light/90 border border-white/10 rounded-xl p-3">
+                <div class="min-w-0 flex-1">
+                  <p class="text-xs sm:text-sm font-bold text-ivory truncate">${item.name}</p>
+                  <p class="text-xs text-gold">&#8377;${item.price} &times; ${qty} = <strong>&#8377;${lineTotal}</strong></p>
+                </div>
+                <div class="flex items-center gap-1.5 shrink-0">
+                  <button onclick="updateQty('${id}', -1)" class="w-7 h-7 rounded-lg bg-navy border border-white/15 text-ivory hover:border-gold font-bold text-xs">-</button>
+                  <span class="w-5 text-center text-xs font-extrabold">${qty}</span>
+                  <button onclick="updateQty('${id}', 1)" class="w-7 h-7 rounded-lg bg-maroon border border-gold/40 text-gold font-bold text-xs">+</button>
+                </div>
+              </div>
+            `;
+          }).join('');
+
+      // Exact 10% delivery charge calculation
+      const deliveryCharge = Math.round(subtotal * 0.10);
+      const grandTotal = subtotal + deliveryCharge;
+
+      document.getElementById('nav-cart-count').textContent = totalCount;
+      document.getElementById('embedded-cart-items').innerHTML = htmlList;
+      document.getElementById('drawer-cart-items').innerHTML = htmlList;
+
+      document.getElementById('emb-subtotal').innerHTML = `&#8377;${subtotal}`;
+      document.getElementById('emb-delivery').innerHTML = `&#8377;${deliveryCharge}`;
+      document.getElementById('emb-total').innerHTML = `&#8377;${grandTotal}`;
+
+      document.getElementById('drw-subtotal').innerHTML = `&#8377;${subtotal}`;
+      document.getElementById('drw-delivery').innerHTML = `&#8377;${deliveryCharge}`;
+      document.getElementById('drw-total').innerHTML = `&#8377;${grandTotal}`;
+    }
+
+    // Copy formatted order text to clipboard (safe execCommand fallback)
+    function copyOrderSummary() {
+      const entries = Object.entries(orderCart);
+      if (entries.length === 0) {
+        showToast('Add items first before copying order');
+        return;
+      }
+
+      let subtotal = 0;
+      const lines = ['VATIKA RESTAURANT (Est. 1996) - DELIVERY ORDER:'];
+      entries.forEach(([id, qty]) => {
+        const item = MENU_ITEMS.find(i => i.id === id);
+        if (item) {
+          const lineTotal = item.price * qty;
+          subtotal += lineTotal;
+          lines.push(`• ${item.name} x${qty} = Rs.${lineTotal}`);
+        }
+      });
+
+      const delivery = Math.round(subtotal * 0.10);
+      const total = subtotal + delivery;
+      lines.push(`Item Subtotal: Rs.${subtotal}`);
+      lines.push(`Delivery Charges (10%): Rs.${delivery}`);
+      lines.push(`Estimated Total: Rs.${total}`);
+      lines.push(`Call 7006950655 for delivery (Dream Park Road, Kathua)`);
+
+      const textArea = document.createElement('textarea');
+      textArea.value = lines.join('\n');
+      document.body.appendChild(textArea);
+      textArea.select();
+      try {
+        document.execCommand('copy');
+        showToast('Order summary copied! Call 7006950655 to confirm.');
+      } catch (err) {
+        showToast('Ready to order! Call 7006950655.');
+      }
+      document.body.removeChild(textArea);
+    }
+
+    // Toggle Slide-Out Drawer
+    function toggleCartDrawer(open) {
+      const drawer = document.getElementById('cart-drawer');
+      if (open) {
+        drawer.classList.remove('hidden');
+      } else {
+        drawer.classList.add('hidden');
+      }
+    }
+
+    // Toggle Mobile Navigation
+    function toggleMobileNav() {
+      const nav = document.getElementById('mobile-nav');
+      nav.classList.toggle('hidden');
+    }
+
+    // Toast notification helper
+    let toastTimeout;
+    function showToast(message) {
+      const box = document.getElementById('toast-box');
+      const text = document.getElementById('toast-text');
+      text.textContent = message;
+      box.classList.remove('opacity-0', 'translate-y-2');
+      box.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        box.classList.remove('opacity-100', 'translate-y-0');
+        box.classList.add('opacity-0', 'translate-y-2');
+      }, 2600);
+    }
+
+    // Initialize on load
+    window.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('year').textContent = new Date().getFullYear();
+      renderMenu();
+      updateCartUI();
+      lucide.createIcons();
+    });
+  </script>
+</body>
+</html>
